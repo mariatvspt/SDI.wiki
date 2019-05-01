@@ -18,6 +18,8 @@ Our system comprises of four main components — a Raspberry Pi, Scanse Sweep LI
 - Stepper Motor
 - Adafruit Stepper Motor HAT
 - DC Boost Step-Up Converter
+- Scanse LIDAR Sweep (Optional)
+- Alexa Echo Dot (Optional)
 
 # System Design:  
 The Wyze Cam delivers fast, live stream footage and allows continuous recording or custom time lapse videos. The camera has 2.8mm focal length, 1920x1080 (1080p) HD video, and boasts end-to-end AES 128-bit encryption and HTTPS secure transfer protocol to AWS cloud.  
