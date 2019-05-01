@@ -34,4 +34,5 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 - **TOTAL: 67.68**
 
 # Pictures & Updates: 
+![](https://github.com/mariatvspt/SDI/blob/master/BaseDiagram.png)
 ![](https://github.com/mariatvspt/SDI/blob/master/Soldering.png)
