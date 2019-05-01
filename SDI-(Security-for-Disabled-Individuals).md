@@ -15,8 +15,9 @@ Our system comprises of four main components — a Raspberry Pi, Scanse Sweep LI
 - 5V, 3.5 A power supply  
 - Raspberry Pi
 - Raspberry Pi Camera
+- Stepper Motor
 - Adafruit Stepper Motor HAT
-- 
+- DC Boost Step-Up Converter
 
 # System Design:  
 The Wyze Cam delivers fast, live stream footage and allows continuous recording or custom time lapse videos. The camera has 2.8mm focal length, 1920x1080 (1080p) HD video, and boasts end-to-end AES 128-bit encryption and HTTPS secure transfer protocol to AWS cloud.  
@@ -24,4 +25,11 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 
 # Challenges:
 
-# Bill of Materials:  
+# Bill of Materials: 
+- Raspberry Pi Camera Module V2-8 Megapixel $19.88 
+- DC Boost Step-Up Converter $7.76
+- Stepper Motor NEMA 17 $17.59
+- Adafruit Stepper Motor HAT*2 $78.84
+- Wooden Base Materials (plywood, screws, glue, washers, anchor) $30.83
+**TOTAL: 67.68**
+
