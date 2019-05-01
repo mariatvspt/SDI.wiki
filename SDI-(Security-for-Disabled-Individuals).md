@@ -33,3 +33,4 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 - Wooden Base Materials (plywood, screws, glue, washers, anchor) $30.83  
 - **TOTAL: 67.68**
 
+# Pictures & Updates: 
