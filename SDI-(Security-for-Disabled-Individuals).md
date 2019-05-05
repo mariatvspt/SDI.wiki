@@ -34,6 +34,92 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 - **TOTAL: 67.68**
 
 # Pictures & Updates: 
+3-6-19
+
+- Initally proposed object identification project
+
+- Redefined our project to security system for Disabled
+
+3-18-19 
+
+- Wrote Project Proposal
+
+- Drafted Bill of Materials
+
+3-20-19 
+
+- Ordered preliminary parts
+
+- Began development with Scanse Sweep
+
+3-24-19 
+
+- Return IP cameras and Amazon Alexa Dot
+
+- Ordered Raspberry Pi Camera 
+
+4-1-19 
+
+- Designed and measured the wooden platform
+
+- Submitted 3D printing / fabrication request on parts
+
+4-3-19 
+
+- Resubmit 3D printing request
+
+- Ordered Nema 17 stepper motor
+
+- Bought plywood, screw, washer, etc from Home Depot
+
+4-7-19 
+
+- Began OpenCV development
+
+- Tested LIDAR accuracy
+
+4-7-19 
+
+- Tested Nema 17 Motor with power supply
+
+- Tested LIDAR accuracy
+
+4-11-19 
+
+- Stepper Motor Hat caught on fire
+
+- Ordered new stepper motor hat
+
+-Finishing up OpenCV installation
+
+4-16-19 
+
+- Ran into issues powering the Nema 17 Motor
+
+- Began testing OpenCV with motor (using power bench in FEDC)
+
+4-19-19 
+
+- OpenCV algorithm was not in sync with the motor
+
+4-20-19 
+
+- Tried different algorithms to better detect motion and move motor
+
+4-25-19 
+
+- Refined movement detection with OpenCV
+
+4-27-19 
+
+- Testing different libraries and uninstalled previous codebase
+
+4-29-19 
+
+- Increase motor speed for smoother rotations
+
+-Installed a new library
+
 ![](https://github.com/mariatvspt/SDI/blob/master/BaseDiagram.png)
 ![](https://github.com/mariatvspt/SDI/blob/master/Soldering.png)
 ![](https://github.com/mariatvspt/SDI/blob/master/IMG_6135.JPG)
