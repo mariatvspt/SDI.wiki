@@ -92,6 +92,8 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 
 -Finishing up OpenCV installation
 
+![](https://github.com/mariatvspt/SDI/blob/master/Soldering.png)
+
 4-16-19 
 
 - Ran into issues powering the Nema 17 Motor
@@ -121,6 +123,5 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 -Installed a new library
 
 ![](https://github.com/mariatvspt/SDI/blob/master/BaseDiagram.png)
-![](https://github.com/mariatvspt/SDI/blob/master/Soldering.png)
 ![](https://github.com/mariatvspt/SDI/blob/master/IMG_6135.JPG)
 ![](https://github.com/mariatvspt/SDI/blob/master/IMG_6134.JPG)
