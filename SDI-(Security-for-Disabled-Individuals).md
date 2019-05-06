@@ -31,7 +31,7 @@ The Scanse Sweep is a single plane scanner. This means that as its head rotates 
 - Stepper Motor NEMA 17 $17.59
 - Adafruit Stepper Motor HAT*2 $78.84
 - Wooden Base Materials (plywood, screws, glue, washers, anchor) $30.83  
-- **TOTAL: 67.68**
+- **TOTAL: 167.68**
 
 # Pictures & Updates: 
 3-6-19
